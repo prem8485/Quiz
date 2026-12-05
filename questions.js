@@ -10,144 +10,184 @@ const questions = [
     // Single Inheritance
     // ==========================================
 
+       // ==========================================
+    // PYTHON FUNDAMENTALS AND OOP (Q26–Q50)
+    // ==========================================
+
+    // ==========================================
+    // EASY LEVEL (Q26–Q33)
+    // Lists, Tuples, Functions, Strings and Loops
+    // ==========================================
+
     {
-        question: "What is inheritance in Python?",
+        question: "Which of the following is a major difference between List and Tuple in Python?",
         options: [
-            "Creating multiple functions",
-            "Acquiring properties and methods of another class",
-            "Creating variables inside a function",
-            "Deleting a class"
+            "List is immutable and Tuple is mutable",
+            "List is mutable and Tuple is immutable",
+            "Both are immutable",
+            "Both are mutable"
         ],
         answer: 1
     },
     {
-        question: "Which of the following represents single inheritance?",
+        question: "Which symbol is used to create a tuple in Python?",
         options: [
-            "class B(A):",
-            "class B(A, C):",
-            "class B:",
-            "class B extends A:"
+            "[]",
+            "{}",
+            "()",
+            "<>"
         ],
-        answer: 0
+        answer: 2
     },
     {
-        question: "What will be the output?\n\nclass A:\n def show(self):\n  print('Parent Class')\n\nclass B(A):\n pass\n\nobj = B()\nobj.show()",
+        question: "What is the purpose of the return statement in a function?",
         options: [
-            "Child Class",
-            "Parent Class",
-            "None",
+            "To repeat a function",
+            "To terminate a loop",
+            "To send a value back from a function",
+            "To define a variable"
+        ],
+        answer: 2
+    },
+    {
+        question: "What will be the output?\n\nx = 'PYTHON'\nprint(x[1:4])",
+        options: [
+            "PYT",
+            "YTH",
+            "YTHO",
+            "THO"
+        ],
+        answer: 1
+    },
+    {
+        question: "Which statement is used to skip the current iteration of a loop?",
+        options: [
+            "break",
+            "pass",
+            "continue",
+            "return"
+        ],
+        answer: 2
+    },
+    {
+        question: "What will be the output?\n\nfor i in range(2, 7, 2):\n    print(i, end=' ')",
+        options: [
+            "2 3 4 5 6",
+            "2 4 6",
+            "2 4 6 8",
+            "3 5 7"
+        ],
+        answer: 1
+    },
+    {
+        question: "Which statement is used as a placeholder when no action is required?",
+        options: [
+            "break",
+            "continue",
+            "return",
+            "pass"
+        ],
+        answer: 3
+    },
+    {
+        question: "What will be the output?\n\nnumbers = [10, 20, 30]\nnumbers[1] = 50\nprint(numbers)",
+        options: [
+            "[10, 20, 30]",
+            "[10, 50, 30]",
+            "(10, 50, 30)",
+            "Error"
+        ],
+        answer: 1
+    },
+
+    // ==========================================
+    // MEDIUM LEVEL (Q34–Q42)
+    // OOP, Constructors, Overriding, Overloading,
+    // Lambda and Multiple Inheritance
+    // ==========================================
+
+    {
+        question: "Which of the following is NOT a fundamental feature of OOP?",
+        options: [
+            "Inheritance",
+            "Encapsulation",
+            "Polymorphism",
+            "Compilation"
+        ],
+        answer: 3
+    },
+    {
+        question: "What is the purpose of the __init__() method in Python?",
+        options: [
+            "To destroy an object",
+            "To initialize object attributes",
+            "To inherit another class",
+            "To define a loop"
+        ],
+        answer: 1
+    },
+    {
+        question: "What will be the output?\n\nclass Student:\n    def __init__(self, name):\n        self.name = name\n\ns = Student('Rahul')\nprint(s.name)",
+        options: [
+            "Student",
+            "self",
+            "Rahul",
+            "Error"
+        ],
+        answer: 2
+    },
+    {
+        question: "What is method overriding in Python?",
+        options: [
+            "Defining multiple classes",
+            "Redefining a parent class method in a child class",
+            "Deleting a method",
+            "Calling two methods simultaneously"
+        ],
+        answer: 1
+    },
+    {
+        question: "Which concept allows the same operator to behave differently for different objects?",
+        options: [
+            "Inheritance",
+            "Encapsulation",
+            "Operator Overloading",
+            "Abstraction"
+        ],
+        answer: 2
+    },
+    {
+        question: "What will be the output?\n\nclass A:\n    def show(self):\n        print('A')\n\nclass B(A):\n    def show(self):\n        print('B')\n\nobj = B()\nobj.show()",
+        options: [
+            "A",
+            "B",
+            "A B",
             "Error"
         ],
         answer: 1
     },
     {
-        question: "What is the parent class also known as?",
+        question: "Which keyword is used to define an anonymous function in Python?",
         options: [
-            "Derived class",
-            "Child class",
-            "Base class",
-            "Object class"
+            "def",
+            "anonymous",
+            "lambda",
+            "function"
         ],
         answer: 2
     },
     {
-        question: "What will be the output?\n\nclass Animal:\n def sound(self):\n  print('Animal Sound')\n\nclass Dog(Animal):\n pass\n\nd = Dog()\nd.sound()",
-        options: [
-            "Dog Sound",
-            "Animal Sound",
-            "Error",
-            "None"
-        ],
-        answer: 1
-    },
-    {
-        question: "Which class inherits the properties of another class?",
-        options: [
-            "Parent class",
-            "Base class",
-            "Child class",
-            "Main class"
-        ],
-        answer: 2
-    },
-    {
-        question: "What will be the output?\n\nclass A:\n x = 10\n\nclass B(A):\n y = 20\n\nobj = B()\nprint(obj.x + obj.y)",
+        question: "What will be the output?\n\nsquare = lambda x: x ** 2\nprint(square(5))",
         options: [
             "10",
-            "20",
-            "30",
-            "Error"
-        ],
-        answer: 2
-    },
-    {
-        question: "Which keyword is used to access the parent class methods?",
-        options: [
-            "parent",
-            "this",
-            "super()",
-            "base"
-        ],
-        answer: 2
-    },
-
-    // ==========================================
-    // MEDIUM LEVEL (Q9–Q17)
-    // Multiple Inheritance
-    // ==========================================
-
-    {
-        question: "What is multiple inheritance in Python?",
-        options: [
-            "One child class inherits from multiple parent classes",
-            "One parent class inherits from multiple child classes",
-            "A class contains multiple objects",
-            "A function contains multiple arguments"
-        ],
-        answer: 0
-    },
-    {
-        question: "Which is the correct syntax for multiple inheritance?",
-        options: [
-            "class C(A, B):",
-            "class C(A):",
-            "class C extends A, B:",
-            "class C(A + B):"
-        ],
-        answer: 0
-    },
-    {
-        question: "What will be the output?\n\nclass A:\n def showA(self):\n  print('Class A')\n\nclass B:\n def showB(self):\n  print('Class B')\n\nclass C(A, B):\n pass\n\nobj = C()\nobj.showA()\nobj.showB()",
-        options: [
-            "Class A",
-            "Class B",
-            "Class A Class B",
-            "Error"
-        ],
-        answer: 2
-    },
-    {
-        question: "What will be the output?\n\nclass A:\n x = 5\n\nclass B:\n y = 10\n\nclass C(A, B):\n pass\n\nobj = C()\nprint(obj.x * obj.y)",
-        options: [
             "15",
-            "50",
-            "5",
-            "10"
+            "20",
+            "25"
         ],
-        answer: 1
+        answer: 3
     },
     {
-        question: "If two parent classes contain a method with the same name, which method is called first in class C(A, B)?",
-        options: [
-            "Class B method",
-            "Class A method",
-            "Both methods",
-            "An error occurs"
-        ],
-        answer: 1
-    },
-    {
-        question: "What will be the output?\n\nclass A:\n def display(self):\n  print('A')\n\nclass B:\n def display(self):\n  print('B')\n\nclass C(A, B):\n pass\n\nC().display()",
+        question: "What is the output of the following code?\n\nclass A:\n    def show(self):\n        print('A')\n\nclass B:\n    def show(self):\n        print('B')\n\nclass C(A, B):\n    pass\n\nC().show()",
         options: [
             "A",
             "B",
@@ -156,121 +196,91 @@ const questions = [
         ],
         answer: 0
     },
-    {
-        question: "Which function is used to check whether one class is a subclass of another?",
-        options: [
-            "isinstance()",
-            "type()",
-            "issubclass()",
-            "id()"
-        ],
-        answer: 2
-    },
-    {
-        question: "What will be the output?\n\nclass A:\n def first(self):\n  print('Python')\n\nclass B:\n def second(self):\n  print('Programming')\n\nclass C(A, B):\n pass\n\nobj = C()\nobj.first()\nobj.second()",
-        options: [
-            "Python",
-            "Programming",
-            "Python Programming",
-            "Error"
-        ],
-        answer: 2
-    },
-    {
-        question: "What does MRO stand for in Python?",
-        options: [
-            "Method Return Object",
-            "Multiple Runtime Operation",
-            "Method Resolution Order",
-            "Main Reference Object"
-        ],
-        answer: 2
-    },
 
     // ==========================================
-    // ADVANCED LEVEL (Q18–Q25)
-    // Multilevel Inheritance
+    // ADVANCED LEVEL (Q43–Q50)
+    // MRO, Operator Overloading, NumPy,
+    // Data Visualization and Lambda
     // ==========================================
 
     {
-        question: "What is multilevel inheritance?",
+        question: "Which method is used to display the Method Resolution Order (MRO) of a class?",
         options: [
-            "A class inherits from two parent classes",
-            "A class inherits from a child class, forming an inheritance chain",
-            "A class contains multiple functions",
-            "A class has no parent class"
+            "class.order()",
+            "mro()",
+            "order()",
+            "resolution()"
         ],
         answer: 1
     },
     {
-        question: "Which of the following represents multilevel inheritance?",
+        question: "Which special method is called when the + operator is used with user-defined objects?",
         options: [
-            "class B(A):",
-            "class C(A, B):",
-            "class C(B): where B inherits A",
-            "class A:"
-        ],
-        answer: 2
-    },
-    {
-        question: "What will be the output?\n\nclass A:\n def showA(self):\n  print('A')\n\nclass B(A):\n def showB(self):\n  print('B')\n\nclass C(B):\n def showC(self):\n  print('C')\n\nobj = C()\nobj.showA()\nobj.showB()\nobj.showC()",
-        options: [
-            "A B C",
-            "C B A",
-            "A C",
-            "Error"
+            "__add__()",
+            "__sum__()",
+            "__plus__()",
+            "__operator__()"
         ],
         answer: 0
     },
     {
-        question: "What will be the output?\n\nclass A:\n x = 10\n\nclass B(A):\n y = 20\n\nclass C(B):\n z = 30\n\nobj = C()\nprint(obj.x + obj.y + obj.z)",
+        question: "What will be the output?\n\nclass Number:\n    def __init__(self, x):\n        self.x = x\n\n    def __add__(self, other):\n        return self.x + other.x\n\na = Number(10)\nb = Number(20)\nprint(a + b)",
         options: [
+            "10",
+            "20",
             "30",
-            "50",
-            "60",
-            "40"
-        ],
-        answer: 2
-    },
-    {
-        question: "In multilevel inheritance, if class C inherits from class B and class B inherits from class A, which class is the indirect parent of C?",
-        options: [
-            "Class B",
-            "Class A",
-            "Both A and B are direct parents",
-            "None"
-        ],
-        answer: 1
-    },
-    {
-        question: "What will be the output?\n\nclass A:\n def display(self):\n  print('Grandparent')\n\nclass B(A):\n pass\n\nclass C(B):\n pass\n\nobj = C()\nobj.display()",
-        options: [
-            "Parent",
-            "Child",
-            "Grandparent",
             "Error"
         ],
         answer: 2
     },
     {
-        question: "What will be the output?\n\nclass A:\n def __init__(self):\n  print('A')\n\nclass B(A):\n def __init__(self):\n  print('B')\n  super().__init__()\n\nclass C(B):\n def __init__(self):\n  print('C')\n  super().__init__()\n\nC()",
+        question: "Which Python library is mainly used for numerical computations and multidimensional arrays?",
         options: [
-            "A B C",
-            "C B A",
-            "B C A",
-            "C A B"
+            "Matplotlib",
+            "NumPy",
+            "Seaborn",
+            "Tkinter"
         ],
         answer: 1
     },
     {
-        question: "What will be the output?\n\nclass A:\n def value(self):\n  return 10\n\nclass B(A):\n def value(self):\n  return super().value() + 5\n\nclass C(B):\n def value(self):\n  return super().value() + 10\n\nobj = C()\nprint(obj.value())",
+        question: "Which function is used to create a NumPy array?",
         options: [
+            "numpy.list()",
+            "numpy.array()",
+            "numpy.create()",
+            "numpy.matrix_list()"
+        ],
+        answer: 1
+    },
+    {
+        question: "Which Python library is commonly used for data visualization?",
+        options: [
+            "NumPy",
+            "OS",
+            "Matplotlib",
+            "Random"
+        ],
+        answer: 2
+    },
+    {
+        question: "Which type of chart is most suitable for displaying trends over time?",
+        options: [
+            "Pie Chart",
+            "Line Chart",
+            "Histogram",
+            "Scatter Plot"
+        ],
+        answer: 1
+    },
+    {
+        question: "What will be the output?\n\nfrom functools import reduce\n\nnumbers = [1, 2, 3, 4]\nresult = reduce(lambda x, y: x + y, numbers)\nprint(result)",
+        options: [
+            "4",
+            "6",
             "10",
-            "15",
-            "20",
-            "25"
+            "24"
         ],
         answer: 2
     }
-
 ];
